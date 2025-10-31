@@ -1,0 +1,49 @@
+:root{
+  --max-w: 640px;
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: #f8fafc;
+  color: #111827;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:32px;
+  min-height:100vh;
+}
+
+.app{
+  width:100%;
+  max-width:var(--max-w);
+  background:white;
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+
+header h1{margin:0 0 12px 0;font-size:1.5rem}
+.todo-input{display:flex;gap:8px;margin-bottom:16px}
+.todo-input input{flex:1;padding:10px;border:1px solid #e5e7eb;border-radius:8px}
+.todo-input button{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:white;cursor:pointer}
+
+.todo-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.todo-item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #f1f5f9;
+}
+.todo-item.completed .text{ text-decoration:line-through; color:var(--muted) }
+
+.todo-item input[type="checkbox"]{width:18px;height:18px}
+.todo-item .text{flex:1;cursor:default}
+.todo-item .actions{display:flex;gap:6px}
+.todo-item button{background:transparent;border:1px solid #e5e7eb;padding:6px 8px;border-radius:6px;cursor:pointer}
+.empty{color:var(--muted)}
+footer{text-align:center;margin-top:18px;color:var(--muted);font-size:0.85rem}
